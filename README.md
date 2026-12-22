@@ -1,76 +1,36 @@
 # Personal Portfolio Website
 
-## Project Overview
+A three-page, responsive HTML and CSS learning project, originally published in May 2026. It introduces basic portfolio content, a shared navigation menu, a gallery and a demonstration contact form.
 
-The Personal Portfolio Website is a responsive multi-page website developed using HTML and CSS. The project was designed to showcase personal information, skills, and projects through a clean and professional web interface.
+## Pages
 
----
+| Page | Purpose |
+| --- | --- |
+| [Home](index.html) | Introduction, links to the other pages and contact form layout |
+| [Hobbies](hobbies.html) | Computing and web-development interests |
+| [Gallery](gallery.html) | Illustrations and links to selected published projects |
 
-## Problem Statement
+**Technologies:** HTML5, CSS3, CSS Grid, Flexbox, media queries and SVG.
 
-Many professionals and students need an online platform to present their skills, achievements, and projects effectively. This project provides a responsive portfolio website that improves online visibility and professional presentation.
+**[View the live website](https://30gbla.github.io/A-personal-multi-page-website-built-with-HTML-and-CSS.ccps/)**
 
----
+## Run locally
 
-## Features
+Clone or download the repository and open `index.html` in a browser. Keep `style.css`, the three HTML files, and the `images/` directory together. No server, JavaScript, or third-party service is required.
 
-- Responsive web design
-- Multi-page website structure
-- Navigation menu and layouts
-- Project showcase section
-- About Me section
-- Contact information section
-- Clean and modern user interface
+## Project history
 
----
+- **May 2026:** [original repository history](https://github.com/30Gbla/A-personal-multi-page-website-built-with-HTML-and-CSS.ccps/commits/main/) includes the first version and earlier homepage evidence.
+- **December 2026:** the missing pages and stylesheet were reconstructed with AI assistance, with the original homepage introduction retained. The repair adds consistent navigation, responsive layouts and original illustrative SVG assets. The historical project files and commits are preserved. The gallery illustrations are not application screenshots.
 
-## Technologies Used
+The form is a nonfunctional layout demonstration; fields are disabled and no personal information is collected. Public contact is through the existing GitHub profile. No private student or contact details have been added to the rebuilt site.
 
-- HTML5
-- CSS3
-- Responsive Web Design
-- Flexbox and Layout Design
+## Future improvements
 
----
+- Add more accessibility and cross-browser checks.
+- Expand the gallery with verified screenshots from independent projects.
+- Connect a real contact form only if an appropriate privacy-preserving backend is needed.
 
-## Screenshots
+## Licence
 
-### Home Page
-![Home Page](screenshots/home-page.png)
-
-### About Section
-![About Section](screenshots/about-section.png)
-
-### Projects Section
-![Projects Section](screenshots/projects-section.png)
-
-### Contact Page
-![Contact Page](screenshots/contact-page.png)
-
----
-
-## Future Improvements
-
-- Add JavaScript interactivity
-- Integrate dark mode feature
-- Connect contact form with backend services
-- Improve animations and transitions
-- Deploy website using a cloud hosting platform
-
----
-
-## How to Run the Project
-
-1. Download or clone the repository.
-2. Open the project folder.
-3. Open `index.html` in any web browser.
-4. Navigate through the pages using the menu.
-
----
-
-## Author
-
-Developed by 30Gbla
-
-
-   
+[MIT](LICENSE)

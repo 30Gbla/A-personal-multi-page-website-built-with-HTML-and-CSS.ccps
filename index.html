@@ -1,49 +1,78 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Salieu | Personal Website</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to my website | Salieu Gbla</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<nav>
-<ul class="menu">
-<li><a href="index.html">Home</a></li>
-<li><a href="hobbies.html">Hobbies</a></li>
-<li><a href="gallery.html">Gallery</a></li>
-</ul>
-</nav>
-
-<header class="fade">
-<h1>Welcome to My Website</h1>
-<p>Hello! My name is Salieu. I am a university student studying computing. I enjoy learning web development and improving my skills.</p>
-</header>
-
-<section>
-<h2>Contact Me</h2>
-<form>
-<label>Name:</label><br>
-<input type="text"><br><br>
-
-<label>Email:</label><br>
-<input type="email"><br><br>
-
-<label>Message:</label><br>
-<textarea rows="4"></textarea><br><br>
-
-<input type="submit" value="Send">
-</form>
-
-<p>Email: <a href="mailto:salieugbla.hope@gmail.com">salieugbla.hope@gmail.com</a></p>
-</section>
-
-<section>
-<h2>HTML Image</h2>
-<img src="images/img_chania.jpg" width="460" height="345">
-
-<h2>HTML Image</h2>
-<img src="images/pic_trulli.jpg" width="500" height="333">
-</section>
-
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">Salieu Gbla</a>
+            <nav aria-label="Main navigation">
+                <ul class="menu">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <header class="hero">
+            <div class="wrap">
+                <p class="eyebrow">Personal website · HTML &amp; CSS</p>
+                <h1>Welcome to my website</h1>
+                <p>Hello! My name is Salieu. I am a computing student who enjoys learning web development and improving my programming skills.</p>
+                <a class="button" href="gallery.html">Explore projects</a>
+            </div>
+        </header>
+        <div class="wrap content">
+            <section class="section" aria-labelledby="about">
+                <h2 id="about">About this website</h2>
+                <p class="intro">This multi-page learning project demonstrates HTML page structure, a shared CSS stylesheet, navigation and responsive design.</p>
+                <div class="cards">
+                    <article class="card">
+                        <span class="tag">01 · Learn</span>
+                        <h3>Interests and hobbies</h3>
+                        <p>Explore the computing and web development topics featured in this website.</p>
+                        <a href="hobbies.html">Read more</a>
+                    </article>
+                    <article class="card">
+                        <span class="tag">02 · Build</span>
+                        <h3>Project gallery</h3>
+                        <p>Browse visual examples and links to the technical projects on GitHub.</p>
+                        <a href="gallery.html">View gallery</a>
+                    </article>
+                    <article class="card">
+                        <span class="tag">03 · Connect</span>
+                        <h3>Portfolio</h3>
+                        <p>Find the source code, project history and documentation on GitHub.</p>
+                        <a href="https://github.com/30Gbla">Visit GitHub</a>
+                    </article>
+                </div>
+            </section>
+            <section class="section card" aria-labelledby="contact">
+                <h2 id="contact">Contact form demonstration</h2>
+                <p class="note">This is an HTML and CSS form layout only. It does not collect, store or send information. Please do not enter personal information.</p>
+                <form aria-label="Demonstration contact form">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Example name" disabled>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Example email" disabled>
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" placeholder="Example message" disabled></textarea>
+                    <button type="button" disabled>Sending unavailable</button>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="wrap">
+            <p>Salieu Gbla · <a href="https://github.com/30Gbla">GitHub profile</a> · Static portfolio website</p>
+        </div>
+    </footer>
 </body>
 </html>

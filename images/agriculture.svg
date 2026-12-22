@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+  <title>Agriculture illustration</title>
+  <rect width="640" height="400" fill="#e9f4e3"/>
+  <circle cx="486" cy="95" r="43" fill="#e9b65d"/>
+  <path d="M0 211 Q120 100 274 210 T640 197 V400 H0Z" fill="#8ebf93"/>
+  <path d="M0 280 Q180 170 320 271 T640 251 V400 H0Z" fill="#4b8c68"/>
+  <path d="M0 350 Q150 262 328 344 T640 310 V400 H0Z" fill="#28664f"/>
+  <g stroke="#d7e9be" stroke-width="7" fill="none" stroke-linecap="round">
+    <path d="M115 386V245 M115 292Q77 286 72 260 M115 320Q148 312 157 281"/>
+    <path d="M304 382V235 M304 280Q265 270 263 242 M304 316Q350 303 357 270"/>
+    <path d="M501 390V254 M501 300Q466 287 464 265 M501 331Q539 317 545 292"/>
+  </g>
+</svg>
